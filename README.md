@@ -1,0 +1,42 @@
+# 🧠 DSA – LeetCode Solutions
+
+Welcome to my **Data Structures and Algorithms (DSA)** repository!
+
+This repository contains my solutions to LeetCode problems as part of my journey to improve problem-solving skills, strengthen DSA concepts, and become a better programmer.
+
+## 🎯 Goal
+
+- Solve at least **one LeetCode problem every day**.
+- Improve problem-solving and logical thinking.
+- Understand different approaches and optimize solutions.
+- Maintain consistency and track my DSA journey.
+
+## 📂 Repository Structure
+
+Solutions are automatically uploaded to this repository using **LeetHub V2**.
+
+Each problem is organized into its respective folder, containing the solution and related problem details.
+
+## 🛠️ Tech Stack
+
+- Language: Java      
+- Platform: [LeetCode](https://leetcode.com/)
+- Automation: [LeetHub V2](https://github.com/raphaelheinz/LeetHub-2.0)
+
+## 📈 My Progress
+
+| Metric | Details |
+|---|---|
+| Daily Goal | 1 Problem |
+| Platform | LeetCode |
+| Upload | LeetHub V2 |
+| Repository | DSA |
+
+## 🔗 Connect With Me
+
+- [LeetCode](https://leetcode.com/u/Shravan-025/)
+- [GitHub](https://github.com/Shravan-025)
+
+---
+
+**Consistency over perfection. One problem at a time! 🚀**
