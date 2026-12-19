@@ -91,6 +91,7 @@ Each problem is organized into its respective folder, containing the solution an
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
 ## Matrix
@@ -106,4 +107,8 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Shravan-025/DSA/tree/master/0114-flatten-binary-tree-to-linked-list) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
