@@ -56,6 +56,7 @@ Each problem is organized into its respective folder, containing the solution an
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Shravan-025/DSA/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0547-number-of-provinces](https://github.com/Shravan-025/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -79,11 +80,13 @@ Each problem is organized into its respective folder, containing the solution an
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Shravan-025/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/Shravan-025/DSA/tree/master/0547-number-of-provinces) |
+| [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Graph Theory
 |  |
 | ------- |
@@ -94,11 +97,13 @@ Each problem is organized into its respective folder, containing the solution an
 | [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Linked List
 |  |
 | ------- |
