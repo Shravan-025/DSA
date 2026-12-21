@@ -78,6 +78,7 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Shravan-025/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
@@ -96,12 +97,14 @@ Each problem is organized into its respective folder, containing the solution an
 | ------- |
 | [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Linked List
@@ -116,4 +119,8 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
