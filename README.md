@@ -81,6 +81,7 @@ Each problem is organized into its respective folder, containing the solution an
 | [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Shravan-025/DSA/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Shravan-025/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Union-Find
 |  |
@@ -99,6 +100,7 @@ Each problem is organized into its respective folder, containing the solution an
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Shravan-025/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Matrix
 |  |
@@ -106,6 +108,7 @@ Each problem is organized into its respective folder, containing the solution an
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
 | [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
+| [0994-rotting-oranges](https://github.com/Shravan-025/DSA/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Shravan-025/DSA/tree/master/1020-number-of-enclaves) |
 ## Linked List
 |  |
