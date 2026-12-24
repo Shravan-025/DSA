@@ -131,4 +131,12 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shravan-025/DSA/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shravan-025/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
