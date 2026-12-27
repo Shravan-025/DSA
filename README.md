@@ -142,6 +142,7 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Shravan-025/DSA/tree/master/0319-bulb-switcher) |
+| [3894-traffic-signal-color](https://github.com/Shravan-025/DSA/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -162,4 +163,12 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/Shravan-025/DSA/tree/master/0785-is-graph-bipartite) |
+## String
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Shravan-025/DSA/tree/master/3894-traffic-signal-color) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Shravan-025/DSA/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
