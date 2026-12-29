@@ -112,6 +112,7 @@ Each problem is organized into its respective folder, containing the solution an
 | [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
 | [0130-surrounded-regions](https://github.com/Shravan-025/DSA/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/Shravan-025/DSA/tree/master/0200-number-of-islands) |
+| [0455-assign-cookies](https://github.com/Shravan-025/DSA/tree/master/0455-assign-cookies) |
 | [0542-01-matrix](https://github.com/Shravan-025/DSA/tree/master/0542-01-matrix) |
 | [0733-flood-fill](https://github.com/Shravan-025/DSA/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Shravan-025/DSA/tree/master/0994-rotting-oranges) |
@@ -183,4 +184,20 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/Shravan-025/DSA/tree/master/0802-find-eventual-safe-states) |
+## Two Pointers
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Shravan-025/DSA/tree/master/0455-assign-cookies) |
+## Greedy
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Shravan-025/DSA/tree/master/0455-assign-cookies) |
+## Sorting
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Shravan-025/DSA/tree/master/0455-assign-cookies) |
+## Quicksort
+|  |
+| ------- |
+| [0455-assign-cookies](https://github.com/Shravan-025/DSA/tree/master/0455-assign-cookies) |
 <!---LeetCode Topics End-->
