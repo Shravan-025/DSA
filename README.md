@@ -141,6 +141,7 @@ Each problem is organized into its respective folder, containing the solution an
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Shravan-025/DSA/tree/master/0001-two-sum) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shravan-025/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -175,6 +176,7 @@ Each problem is organized into its respective folder, containing the solution an
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/Shravan-025/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [3894-traffic-signal-color](https://github.com/Shravan-025/DSA/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
